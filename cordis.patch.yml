@@ -1,0 +1,3 @@
+- insert:
+    - id: dev-cloud
+      name: 'dsh-dev-cloud'
