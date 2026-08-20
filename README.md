@@ -10,3 +10,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-dev-cloud
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-dev-cloud
+```
