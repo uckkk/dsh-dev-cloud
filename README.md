@@ -1,0 +1,12 @@
+# dsh-dev-cloud · 云服务
+
+## 工具
+
+- `list_cloud`：列出 云服务 条目。
+- `get_cloud`：按 id 或名称查询 云服务 条目详情。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-dev-cloud
+```
